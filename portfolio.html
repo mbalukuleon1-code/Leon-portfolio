@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Leon's portfolio</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.o">
+        <style>
+            body{
+                margin: 0;
+                font-family: Arial, Helvetica, sans-serif;
+                background-color: #f4f4f4;
+                color-scheme: #333;
+            }
+            nav{
+                background-color: darkblue;
+                padding: 18px;
+                text-align: center;
+            }
+            nav a{
+                color: white;
+                text-decoration: none;
+                margin: 15px;
+                font-size: 18px;
+            }
+            section{
+                padding: 60px 20px;
+                text-align: center;
+            }
+            h1,
+            h2{
+                color: darkblue;
+            }
+            .hero{
+                background-color: lightblue;
+            }
+            .projects{
+                display: flex;
+                justify-content: center;
+                gap: 25px;
+                flex-wrap: wrap;
+            }
+            .project{
+                background-color: white;
+                width: 280px;
+                padding: 20px;
+                border-radius: 10px;
+                box-shadow: 0 4px 10px gray;
+            }
+            .project img{
+                width: 100%;
+                border-radius: 8px;
+            }
+            .button{
+                display: inline-block;
+                background-color: darkblue;
+                color: white;
+                padding: 12px 20px;
+                text-decoration: none;
+                border-radius: 8px;
+                margin-top: 10px;
+            }
+            footer{
+                background-color: darkblue;
+                color: white;
+                text-align: center;
+                padding: 20px;
+            }
+            @media(max-width:600px){
+                nav a{
+                    display: block;
+                    margin: 10px;
+                }
+                .project{
+                    width: 80%;
+                }
+                h1{
+                    font-size: 32px;
+                }
+            }
+            </style>
+    </head>
+    <body>
+        <!--NAVIGATION-->
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <!--HOME-->
+        <section id="home" class="hero">
+            <h1>Hi, I'm Leon</h1>
+            <p>Certificate of ICT student and Beginner web Developer.</p>
+            <a href="#projects" class="button">View my projects</a>
+        </section>
+        <!--ABOUT-->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>My name is Leon. I am a certificate of ICT student learning Web development.</p>
+            <p>I enjoy Creating websites and developing my computer skills.</p>
+        </section>
+        <!--PROJECTS-->
+        <section id="projects">
+            <h2>My projects</h2>
+            <div class="projects">
+                <div class="project">
+                    <img src="images/web-design.jpg" alt="Business Website">
+                    <h3>Business Website</h3>
+                    <p>A responsive business website created using HTML and CSS.</p>
+                    <a href="index.html" class="button">View project</a>
+                </div>
+                <div class="project">
+                    <img src="images/web-design.jpg" alt="portfolio Website">
+                    <h3>portfolio Website</h3>
+                    <p> A personal portfolio website showing my skills and projects.</p>
+                </div>
+                <div class="project">
+                    <img src="images/web-design.jpg" alt="Web Design project">
+                    <h3>Web Design Project</h3>
+                    <p>A sample designed for a potential business client.</p>
+                </div>
+            </div>
+        </section>
+        <!--SKILLS-->
+        <section id="skills">
+            <h2>My skills</h2>
+            <p>HTML</p>
+            <p>CSS</p>
+            <p>Responsive Web Design</p>
+            <p>Basic Computer support</p>
+        </section>
+        <!--CONTACT-->
+        <section id="contact">
+            <h2>Contact me</h2>
+            <p>Interested in working with me?</p>
+            <p>Email:leonmbaluku1@gmail.com</p>
+            <a href="mailto:leonmbaluku1@gmail.com" class="button">Contact me</a>
+        </section>
+        <!--FOOTER-->
+        <footer>
+            <&copy;2026 Leon's portfolio</p>
+        </footer>
+    </body>
+</html>
