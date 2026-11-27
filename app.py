@@ -1,5 +1,6 @@
 import streamlit as st
 st. title("Hi I'm Leon")
+st.image("IMG_20261127_225045.jpg", width=250)
 st.write("I'm learning python in Machakos Kenya")
 st.write("I build simple, useful apps.")
 st.divider()
